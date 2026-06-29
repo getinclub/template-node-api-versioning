@@ -1,0 +1,10 @@
+{
+  "name": "template-node-api-versioning",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/api.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
